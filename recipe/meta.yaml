@@ -1,5 +1,5 @@
 {% set name = "solarmach" %}
-{% set version = "0.5.7" %}
+{% set version = "0.6.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/solarmach-{{ version }}.tar.gz
-  sha256: 972d8a7bba080a8e477d0756c3f01d41f018dcea15bcd19216c2f7004aa3451e
+  sha256: 0c19f66426c3a490da058036f7a6c9839b512b850c79a0c5638920afa8f4adaa
 
 build:
   noarch: python
